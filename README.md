@@ -175,4 +175,4 @@ const userHook = useUserApi("/users/1");
 
 ## 라이센스
 
-MIT
+KimByeongNyeon
